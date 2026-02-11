@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to bottom,rgba(0,0,0,0.8)60%,rgba(0,0,0,0.8)60%),url(nature\ image.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:109vh;
+}
+.navbar{
+    margin:auto;
+    justify-content: center;
+    text-align: center;
+
+}
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    background-color: black;
+    color:white;
+    gap: 5em;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+.navbar ul li a:hover{
+    color: red;
+    transition: 0.5ease;
+}
+.icon{
+    justify-content: center;
+    margin-bottom: 50px;
+
+}
+.login{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
